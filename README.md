@@ -10,7 +10,7 @@ Développeur web à **Bamako, Mali** 🇲🇱. Je crée des applications pour le
 
 #### 🛠️ Technologies
 
-TypeScript · React · Node.js · Vite · Tailwind CSS · shadcn/ui
+TypeScript · React · Rust · Node.js · Vite · Tailwind CSS · shadcn/ui
 
 #### 🤝 Me contacter
 
