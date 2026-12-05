@@ -15,3 +15,8 @@ TypeScript · React · Rust · Node.js · Vite · Tailwind CSS · shadcn/ui
 #### 🤝 Me contacter
 
 Ouvrez une issue sur un de mes projets.
+
+
+#### 🌐 Me suivre
+
+X : [@momo_ouologuem](https://x.com/momo_ouologuem) · DEV : [dev.to/momoouologuem](https://dev.to/momoouologuem) · Facebook : [Tech by Momo](https://www.facebook.com/techbymomo)
